@@ -1,0 +1,100 @@
+{
+ "players": [
+  {
+   "name": "Ana",
+   "pos": "P",
+   "obp": 0.31,
+   "slg": 0.38,
+   "speed": 5,
+   "defense": 9
+  },
+  {
+   "name": "Bia",
+   "pos": "C",
+   "obp": 0.36,
+   "slg": 0.52,
+   "speed": 4,
+   "defense": 9
+  },
+  {
+   "name": "Cris",
+   "pos": "1B",
+   "obp": 0.39,
+   "slg": 0.61,
+   "speed": 3,
+   "defense": 7
+  },
+  {
+   "name": "Duda",
+   "pos": "2B",
+   "obp": 0.42,
+   "slg": 0.44,
+   "speed": 9,
+   "defense": 8
+  },
+  {
+   "name": "Eva",
+   "pos": "3B",
+   "obp": 0.35,
+   "slg": 0.55,
+   "speed": 5,
+   "defense": 8
+  },
+  {
+   "name": "Fabi",
+   "pos": "SS",
+   "obp": 0.4,
+   "slg": 0.47,
+   "speed": 10,
+   "defense": 10
+  },
+  {
+   "name": "Gabi",
+   "pos": "LF",
+   "obp": 0.33,
+   "slg": 0.49,
+   "speed": 7,
+   "defense": 6
+  },
+  {
+   "name": "Hana",
+   "pos": "CF",
+   "obp": 0.38,
+   "slg": 0.46,
+   "speed": 10,
+   "defense": 9
+  },
+  {
+   "name": "Iris",
+   "pos": "RF",
+   "obp": 0.34,
+   "slg": 0.58,
+   "speed": 6,
+   "defense": 7
+  },
+  {
+   "name": "Ju",
+   "pos": "SS",
+   "obp": 0.29,
+   "slg": 0.35,
+   "speed": 8,
+   "defense": 7
+  },
+  {
+   "name": "Kika",
+   "pos": "CF",
+   "obp": 0.3,
+   "slg": 0.4,
+   "speed": 9,
+   "defense": 6
+  },
+  {
+   "name": "Lara",
+   "pos": "1B",
+   "obp": 0.27,
+   "slg": 0.33,
+   "speed": 4,
+   "defense": 6
+  }
+ ]
+}
